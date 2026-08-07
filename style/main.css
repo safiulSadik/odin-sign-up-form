@@ -1,0 +1,183 @@
+@font-face {
+  font-family: "Norse";
+    src: url("../font/norse/Norsebold.otf") format("opentype");
+}    
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}  
+
+body {
+  display: flex;
+  flex-flow: row nowrap;
+}  
+
+.first-article {
+  height: 100vh;
+  width: 33vw;
+
+  background-image: url(../image/ngoc-nguyen-phuong-M6BMH-9Aj8Q-unsplash.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  position: relative;
+}  
+
+.first-article h1 {
+  font-family: Norse, sans-serif;
+  color: aliceblue;
+  letter-spacing: 5px;
+  font-size: 5rem;
+  background-color: #33333379;
+  text-align: center;
+  margin-top: 20vh;
+  padding: 1rem;
+}  
+
+.first-article h1::before {
+  content: "";
+  display: inline-block;
+  width: 80px;
+  height: 80px;
+  margin-right: 5px;
+
+  background-image: url(../image/odin-lined.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}    
+
+footer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: smaller;
+  position: absolute;
+  width: 100%;
+  bottom: 5px;
+  text-align: center;
+}
+
+footer p {
+  color: white;
+  /* background-color: #333; */
+}
+
+footer a {
+  color: white;
+}
+
+.second-article {
+  height: 100vh;
+  width: 77vw;
+  display: flex;
+  flex-flow: column nowrap;
+  font-family: Arial, Helvetica, sans-serif;
+}  
+
+.first-section {
+  height: 35vh;
+  width: 100%;
+  position: relative;
+  overflow: auto;
+  background-color: #f9fafb;
+}
+
+.first-section h2:first-child {
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: auto;
+  font-weight: bold;
+  padding: 12rem 1rem 1rem 1rem;
+  line-height: 1.5rem;
+  letter-spacing: 1px;
+  display: inline-block;
+  width: 80%;
+}
+
+
+.first-section h2:last-child {
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: auto;
+  font-weight: bold;
+  padding-left: 1rem;
+  line-height: 1.5rem;
+  letter-spacing: 1px;
+}
+
+
+
+.second-section {
+  height: 30vh;
+  width: 100%;
+  box-shadow: 0 5px 10px -5px gray;
+}  
+
+.second-section h2 {
+  padding-top: 1rem;
+  padding-left: 1rem;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;  
+  padding: 1rem 1.5rem;
+  width: 60%;
+}
+
+.fields{
+  display: flex;
+  flex-flow: column nowrap;
+}
+
+.fields label {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.8;
+  font-size: 0.8rem;
+}
+
+
+.fields input {
+  /* font-size: 1rem; */
+  letter-spacing: 1px;
+  width: 250px;
+  padding: 3px;
+}
+
+input:user-valid {
+  border: 2px solid rgb(103, 242, 103);
+}
+
+input:user-invalid {
+  border: 2px solid rgba(255, 0, 0, 0.452);
+}
+
+.third-section {
+  height: 35vh;
+  width: 100%;
+  background-color: #f9fafb;
+}  
+
+.third-section button {
+  padding: 15px;
+  border-radius: 7px;
+  width: 200px;
+  font-size: 1rem;
+  background-color: #46661b;
+  color: aliceblue;
+  font-weight: 500;
+  margin: 2rem;
+}
+
+.third-section p {
+  padding-left: 2rem;
+}
+
+
+.third-section p a {
+  color: #46661b;
+  text-decoration: none;
+  font-weight: bolder;
+}
